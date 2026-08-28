@@ -1,0 +1,4 @@
+{
+  "name": "functions-chainalysis",
+  "install": "npm ci"
+}
